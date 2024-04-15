@@ -13,3 +13,9 @@ O projeto visa desenvolver uma aplicação móvel e web para facilitar a organiz
 
 # Business Case Simplificado
 
+### Benefícios
+
+
+
+### ROI
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-three/assets/59907505/75ee3f19-90ff-4ad0-b8e8-22b04adc80ef)
