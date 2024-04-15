@@ -1,6 +1,14 @@
 # Termo de Abertura
 ### Principais stakeholders
-- Donos de quadras
+
+| stakeholders | Objetivo |
+----------------------|------------
+|Clientes|  |
+|Donos de quadras |  |
+|Equipe de Gerencia |  |
+|Equipe de Desenvolvedores|  |
+|Prefeitura do Rio de Janeiro |  |
+
 
 ### Cronograma de marcos
 | Entrega do frontend | 23/04/2024 |
