@@ -3,11 +3,11 @@
 
 | stakeholders | Objetivo |
 ----------------------|------------
-|Clientes|  |
-|Donos de quadras |  |
-|Equipe de Gerencia |  |
-|Equipe de Desenvolvedores|  |
-|Prefeitura do Rio de Janeiro |  |
+|Clientes| Usufruir de uma plataforma fácil de usar para registro e reserva de jogos.|
+|Donos de quadras | Atrair um grande número de clientes para alugar as quadras.|
+|Equipe de Gerencia | Gerenciar efetivamente o orçamento do projeto e garantir sua viabilidade financeira.|
+|Equipe de Desenvolvedores| Desenvolver e manter uma plataforma online robusta e intuitiva para agendamento de jogos.|
+|Prefeitura do Rio de Janeiro | Colaborar com o projeto fornecendo informações sobre espaços esportivos disponíveis e apoiando a divulgação das atividades.|
 
 
 ### Cronograma de marcos
