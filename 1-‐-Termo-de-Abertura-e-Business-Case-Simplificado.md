@@ -15,6 +15,8 @@ O projeto visa desenvolver uma aplicação móvel e web para facilitar a organiz
 
 ### Benefícios
 
+### Riscos
+- Concorrência: ja existe um big player no mercado [Chega+] 
 
 
 ### ROI
