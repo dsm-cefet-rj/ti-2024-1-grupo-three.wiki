@@ -79,7 +79,7 @@ Aceitar solicitação de entrada no torneio | - | - | RU | -
 
 
 ### Responsáveis por Entidade:
-Time: Lucas Teixeira
-Jogador: Lucas Calmon
-Campeonato: Marcus Junior
-Fórum de mensagens: Bruno Chaves
+Time: Lucas Teixeira <br>
+Jogador: Lucas Calmon <br>
+Campeonato: Marcus Junior <br>
+Fórum de mensagens: Bruno Chaves <br>
