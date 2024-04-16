@@ -19,6 +19,8 @@
 O projeto visa desenvolver uma aplicação móvel e web para facilitar a organização de partidas de futebol amador. A plataforma contará com quatro perfis de usuários distintos: Jogadores, Administradores de Time, Administradores de Torneio e Administradores Gerais. Entre as principais funcionalidades, destacam-se o cadastro de usuários, criação de times, convites para participação em campeonatos e interação através de fóruns. A monetização será feita por meio de anúncios e planos de assinatura premium. O desenvolvimento seguirá etapas de definição de requisitos, implementação das funcionalidades, escolha da plataforma de hospedagem, estratégias de monetização, marketing e suporte contínuo aos usuários. O objetivo é oferecer uma solução inovadora para otimizar a organização de partidas de futebol amador, proporcionando uma experiência integrada e eficaz para os usuários.
 
 ### Critérios de Aceitação e Término do Projeto
+- Produto finalizado com o cumprimento de todos os Requisitos bem Desenvolvidos de acordo com o solicitado pelo cliente
+- Documentação finalizada contendo as informações sobre todas módulos desenvolvidos do software
 
 ### Risco Geral do Projeto
 
