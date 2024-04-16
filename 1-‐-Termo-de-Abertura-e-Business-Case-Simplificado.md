@@ -22,9 +22,6 @@ O projeto visa desenvolver uma aplicação móvel e web para facilitar a organiz
 - Produto finalizado com o cumprimento de todos os Requisitos bem Desenvolvidos de acordo com o solicitado pelo cliente
 - Documentação finalizada contendo as informações sobre todas módulos desenvolvidos do software
 
-### Risco Geral do Projeto
-
-### Recursos Disponíveis
 
 # Business Case Simplificado
 
