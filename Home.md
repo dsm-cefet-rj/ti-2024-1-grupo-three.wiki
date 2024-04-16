@@ -17,4 +17,4 @@
 
 
 ## Link para a apresentação
-(https://youtu.be/ZTh1XwC9eTM)
+https://youtu.be/ZTh1XwC9eTM
