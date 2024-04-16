@@ -8,7 +8,7 @@ Planejamento de Custo | 29 | R$ 464,00
 Planejamento de Comunicação | 25 | R$ 400,00
 Monitoramento e controle | 120 | R$ 1.920,00
 Margem de Contingência de Riscos | 35 | R$ 560,00
-gerencia |   | R$ 4.304,00
+gerencia | 269 | R$ 4.304,00
   |   |  
 Business Case | 3 | R$ 48,00
 Processo de negócio | 2 | R$ 32,00
@@ -16,7 +16,7 @@ Brainstorming e discussão | 1 | R$ 16,00
 Definição dos casos de Uso | 2 | R$ 32,00
 Matriz perfil x funcionalidade | 3 | R$ 48,00
 Construção de matriz | 3 | R$ 48,00
-Prototipagem |   | R$ 224,00
+Prototipagem | 14 | R$ 224,00
   |   |  
 Prototipagem | 60 | R$ 960,00
 Componentização do frontend | 40 | R$ 640,00
