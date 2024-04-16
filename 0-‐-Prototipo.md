@@ -78,7 +78,7 @@ Aceitar solicitação de entrada no torneio | - | - | RU | -
 17. Passar a liderança do time
 
 
-# Responsáveis por Entidade:
+# Responsáveis por Entidade
 - Time: Lucas Teixeira 
 - Jogador: Lucas Calmon 
 - Campeonato: Marcus Junior 
