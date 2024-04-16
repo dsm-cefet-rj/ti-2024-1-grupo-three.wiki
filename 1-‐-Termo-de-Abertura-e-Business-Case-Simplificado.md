@@ -34,6 +34,8 @@ O Projeto Futebrol busca capitalizar a popularidade do futebol, oferecendo uma p
 - Fácil divulgação não necessitante obrigatoriamente de marketing [Divulgação boca a boca]
 - Lei de Incentivo ao Esporte
 
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-three/assets/59907505/69ad7173-075f-4264-9c5c-096777c0b813)
+
 ### Riscos
 - Concorrência: ja existe um big player no mercado [Chega+]
 
