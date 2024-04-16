@@ -28,10 +28,17 @@ O projeto visa desenvolver uma aplicação móvel e web para facilitar a organiz
 
 # Business Case Simplificado
 
+### Sumario Executivo
+O Projeto Futebrol busca capitalizar a popularidade do futebol, oferecendo uma plataforma online para organizar partidas amadoras, com foco na divulgação boca a boca e possíveis benefícios da Lei de Incentivo ao Esporte. A estratégia de divulgação reduz a necessidade de investimento em marketing, enquanto a possibilidade de aproveitar a lei oferece oportunidades adicionais de financiamento. Com um índice de benefício/custo de 2,69 e um lucro estimado em R$ 69.296,65, o Futebrol demonstra potencial para gerar retorno financeiro aos investidores.
+
+
 ### Benefícios
+- Popularidade Do futebol como esporte
+- Fácil divulgação não necessitante obrigatoriamente de marketing [Divulgação boca a boca]
+- Lei de Incentivo ao Esporte
 
 ### Riscos
-- Concorrência: ja existe um big player no mercado [Chega+] 
+- Concorrência: ja existe um big player no mercado [Chega+]
 
 
 ### ROI
