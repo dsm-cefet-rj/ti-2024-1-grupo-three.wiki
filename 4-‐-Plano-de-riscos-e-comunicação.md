@@ -1,4 +1,5 @@
 # Plano de riscos
+[link do Plano de Riscos](https://docs.google.com/spreadsheets/d/1tX2nOYKvUFKLRFBulcszOoIRJ7G555MeGQdNRqe5BKk/edit#gid=1476770204)
 ### Probabilidade e impacto
 índice | Escala | Probabilidade | impacto sobre os objetivos do projeto
 -- | -- | -- | --
