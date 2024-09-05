@@ -44,7 +44,7 @@ Sair do time | RU | - | - | -
 Aceitar convite do time | RU | - | - | -
 Pesquisar torneios | R | R | - | -
 Pesquisar times | R | R | - | -
-Enviar mensagem em fórum do torneio | RUD | R | R | RUD
+Enviar mensagem em fórum do torneio | CRUD | R | R | R
 Dar notas aos jogadores | RU | - | - | -
 Criar torneio | - | - | C | -
 Deletar torneio | - | - | D | -
