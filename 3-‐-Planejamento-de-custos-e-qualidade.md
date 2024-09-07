@@ -42,4 +42,4 @@ Garantir que o projeto esteja alinhado com os requisitos do cliente, mantendo as
 | --- | --- | --- | --- |
 | Teams | Project Libre | Visual Studio Code | Github |
 | Whatsapp | Excel | |  |
-| Discord |  | |  |
+| Discord | Figma | |  |
