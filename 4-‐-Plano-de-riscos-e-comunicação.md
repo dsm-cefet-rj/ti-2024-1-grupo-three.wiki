@@ -22,10 +22,15 @@ Gerencia | falta de documentação | 1 | 3 | prevenir | Documentar Semanalmente 
 
 
 # Plano de Comunicação
-| Comunicação | Publico Alvo |  Formato | Meio | Propósito |
-| --- | --- | --- | --- | --- |
-Reuniões de Gestão | Grupo de Gerencia | Ligação | Teams & Discord | Avaliação do Progresso do Projeto e Definição das Etapas Futuras |
-Comunicação com Equipe de PSW | Todos | Mensagens de Texto | Teams & Whatsapp | Tirar duvidas sobre o processo de desenvolvimento |
+
+> Equipe de desenvolvimento optou por não realizar chamadas de voz ou vídeo 
+
+| Comunicação| Frequência | Público Alvo| Formato| Meio | Propósito |                                                                               
+| --- | --- |--- | --- | --- | --- |
+| Reuniões com PMO | Semanal| PMO e Equipe de Gerência | Presencial | Sala de Aula | Dialogar com o PMO sobre a gestão do projeto e submeter os documentos semanais. |
+| Reuniões de Gestão | Semanal| Equipe de Gerência | Ligação | Teams & Discord | Avaliação do Progresso do Projeto e Definição das Etapas Futuras |
+| Resolução de duvidas com Equipe de desenvolvimento | Ocasional | Equipes de Gerência e de Desenvolvimento | Mensagens de Texto | Teams & Whatsapp | Tirar duvidas sobre o processo de desenvolvimento |
+| Reunião Geral das Equipes	| Semanal | Equipes de Gerência e de Desenvolvimento | Presencial | Sala de aula | Conversa sobre o progresso do projeto e definição dos próximos passos |
 
 
 
