@@ -31,7 +31,18 @@ Criação de Controladores | 170 | R$ 2.720,00
 integração com Client side | 57 | R$ 912,00
 Documentação e Testes | 26 | R$ 416,00
 Server Side | 301 | R$ 4.816,00
+  |   |  
+Total | 1.718 | R$ 26.010,00
 
+### Objetivo
+Garantir que o projeto esteja alinhado com os requisitos do cliente, mantendo as entregas dentro do prazo e do orçamento, através da otimização de recursos e da minimização de desperdícios. Isso permitirá a entrega de um produto final de alta qualidade sem exceder os limites financeiros estabelecidos.
+
+### Ferramentas
+| Comunicação | Gerencia | Code | Versionamento |
+| --- | --- | --- | --- |
+| Teams | Project Libre | Visual Studio Code | Github |
+| Whatsapp | Excel | |  |
+| Discord |  | |  |
 
 ### Objetivo
 Garantir que o projeto esteja alinhado com os requisitos do cliente, mantendo as entregas dentro do prazo e do orçamento, através da otimização de recursos e da minimização de desperdícios. Isso permitirá a entrega de um produto final de alta qualidade sem exceder os limites financeiros estabelecidos.
