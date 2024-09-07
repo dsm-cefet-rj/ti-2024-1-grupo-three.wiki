@@ -1,2 +1,2 @@
-# Reporte de Qualidade
+# Report de Qualidade
 # Status Report
