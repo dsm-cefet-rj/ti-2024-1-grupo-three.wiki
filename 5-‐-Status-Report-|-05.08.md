@@ -21,3 +21,20 @@ Esta mudança viabiliza a produção do software dentro do novo prazo estabeleci
 | Aprovado         | Aprovado                      | 05/08/2024            | 05/08/2024                 | 05/08/2024                     |
 
 # Status Report
+
+
+
+## Conquistas
+- Utilização do tempo da greve para melhorias no trabalho.
+
+## Riscos
+
+## Problemas
+- Mudança de calendário docente, devido a greve.
+- Saída de um dos integrantes da equipe de gestão do projeto.
+
+## Proximos passos
+- Ajustar datas dos entregaveis
+- Avançar o Backend
+- Testar funcionalidades
+- Ajustar Login
