@@ -53,21 +53,15 @@
 
 # Plano de Qualidade
 
----
-
-### Objetivo
+## Objetivo
 Garantir que o projeto atenda aos requisitos do cliente, cumprindo os prazos e o orçamento estipulados, por meio da otimização de recursos e redução de desperdícios. O objetivo é entregar um produto final de alta qualidade, mantendo-se dentro dos limites financeiros e temporais estabelecidos.
 
----
-
-### Responsabilidades
+## Responsabilidades
 
 - **Equipe de Desenvolvimento:** Assegurar que todo o código e funcionalidades desenvolvidas estejam em conformidade com os requisitos especificados, realizando testes contínuos de funcionalidade e integração.
 - **Equipe de Gerenciamento:** Monitorar a execução do projeto, garantindo que as práticas de qualidade sejam seguidas, e coordenar a comunicação entre as partes interessadas para garantir a conformidade com o plano de qualidade.
 
----
-
-### Testes
+## Testes
 
 - **Testes de Funcionalidade:** Verificam se as funcionalidades do sistema operam conforme especificado nos requisitos. Esses testes são realizados pela equipe de desenvolvimento durante o ciclo de desenvolvimento.
   
@@ -77,18 +71,14 @@ Garantir que o projeto atenda aos requisitos do cliente, cumprindo os prazos e o
   
 - **Testes de Aceitação:** Realizados pela equipe de gerenciamento e partes interessadas para validar se o sistema atende aos requisitos de negócios e está pronto para ser entregue ao cliente. Esses testes são a última etapa antes da aprovação final do produto.
 
----
-
-### Critérios de Aceitação
+## Critérios de Aceitação
 
 - Todas as funcionalidades devem ser implementadas e testadas conforme os requisitos especificados.
 - O sistema deve ser compatível com os ambientes operacionais definidos (navegadores, dispositivos, sistemas operacionais).
 - A integração entre os módulos deve ocorrer sem erros, garantindo uma experiência de usuário fluida.
 - O produto final deve ser aprovado no teste de aceitação, demonstrando conformidade com os requisitos do cliente e estando livre de bugs críticos.
 
----
-
-### Fluxograma de Tratamento de Bugs
+## Fluxograma de Tratamento de Bugs
 
 1. **Identificação do Bug**: Qualquer membro da equipe ou usuário de teste pode identificar e reportar um bug.
 2. **Registro do Bug**: O bug é registrado no sistema de controle de bugs, com detalhes sobre sua ocorrência, impacto e passos para reprodução.
@@ -98,9 +88,7 @@ Garantir que o projeto atenda aos requisitos do cliente, cumprindo os prazos e o
 6. **Validação Final**: Após a correção e reteste, o bug é validado e marcado como resolvido. O sistema passa por uma última verificação de qualidade antes de ser liberado.
 7. **Fechamento**: O bug é fechado e o ciclo de tratamento é documentado.
 
----
-
-### Ferramentas e Seus Papéis na Qualidade
+## Ferramentas e Seus Papéis na Qualidade
 
 - **Teams/Discord/Whatsapp:** Facilita a comunicação rápida e eficiente entre as equipes, garantindo que as questões de qualidade sejam discutidas e resolvidas sem atrasos.
   
@@ -112,9 +100,7 @@ Garantir que o projeto atenda aos requisitos do cliente, cumprindo os prazos e o
   
 - **Github:** Sistema de controle de versão que permite a rastreabilidade das alterações no código e facilita a revisão de código por pares, garantindo que padrões de qualidade sejam mantidos em cada commit.
 
----
-
-### Revisão e Acompanhamento
+## Revisão e Acompanhamento
 
 - **Reuniões Semanais:** Discussões regulares para revisar o progresso, abordar problemas de qualidade e ajustar o plano conforme necessário.
 - **Relatórios de Qualidade:** Relatórios periódicos serão gerados para monitorar a adesão aos critérios de qualidade e a eficácia dos testes realizados.
