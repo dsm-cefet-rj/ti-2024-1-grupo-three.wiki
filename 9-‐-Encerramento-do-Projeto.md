@@ -28,7 +28,7 @@
 
 ## Satisfação do Cliente
 - **Orçamento:** Dentro do previsto.
-- **Cronograma:** Pontual.
+- **Cronograma:** Atrasado.
 - **Escopo:** Atendeu às necessidades.
 - **Qualidade:** Dentro das expectativas.
 - **Comunicação:** Insuficiente.
