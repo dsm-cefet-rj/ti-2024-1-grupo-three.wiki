@@ -21,6 +21,7 @@ Esta mudança viabiliza a produção do software dentro do novo prazo estabeleci
 | Aprovado         | Aprovado                      | 05/08/2024            | 05/08/2024                 | 05/08/2024                     |
 
 # Status Report
+[Link da planilha](https://1drv.ms/f/s!AielbXlFzG39jJRwv_h4pPqoxuKzpg?e=a1N1Iu)
 ![image](https://github.com/user-attachments/assets/c61b24a1-77d8-4a4a-97ba-cf596f442869)
 
 ![image](https://github.com/user-attachments/assets/77ee3687-df35-4b1f-b9b1-6d5f7b46f757)
