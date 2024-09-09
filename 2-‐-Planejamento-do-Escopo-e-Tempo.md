@@ -11,4 +11,5 @@
 # Diagrama de Gannt
 ![image](https://github.com/user-attachments/assets/d8694f7a-c667-44b9-984a-d102d852f9dd)
 ![image](https://github.com/user-attachments/assets/eb61a395-9295-49fc-9ae7-d4fe4c44ecb8)
+![image](https://github.com/user-attachments/assets/9a443772-a20c-4761-9fef-6a338fba308c)
 
