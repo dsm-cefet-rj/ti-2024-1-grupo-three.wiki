@@ -1,4 +1,5 @@
 # Relatório de Encerramento do Projeto: FuteBRol
+[_Link para o documento_](https://docs.google.com/document/d/1_NVFTCvtZQM1aIw08XvkEeEJA3eeEcho/edit)
 
 ## Informações sobre o Projeto
 - **Nome do projeto:** FuteBRol
