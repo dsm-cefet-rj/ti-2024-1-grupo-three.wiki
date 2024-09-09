@@ -22,7 +22,11 @@
 - **Torneios:** Criação e organização de torneios.
 - **Login:** Gerenciamento de acesso dos usuários.
 
-## Performance de Orçamento e Satisfação do Cliente
+## Performance de Orçamento
+![image](https://github.com/user-attachments/assets/b74caa5b-d1be-49b4-ae93-a9ec52e0f6d6)
+![image](https://github.com/user-attachments/assets/055289cd-2344-40f8-ab96-3287550e79ed)
+
+## Satisfação do Cliente
 - **Orçamento:** Dentro do previsto.
 - **Cronograma:** Pontual.
 - **Escopo:** Atendeu às necessidades.
