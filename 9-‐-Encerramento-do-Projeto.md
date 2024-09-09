@@ -51,3 +51,11 @@
 - **Gerenciamento de Tempo:** Melhorar a organização do tempo, especialmente em situações adversas como greves.
 - **Gerenciamento:** Aprender a manter o cronograma, mas estar preparado para imprevistos.
 - **Comunicação:** A importância de uma comunicação transparente e constante para o sucesso do projeto.
+
+## Revisão do produto
+- Ficou pendente a finalização do sistema de convites.
+- Ficou pendente a Integração de partidas com o front-end.
+
+## Informações adicionais
+- Uma das entregas não foi concluída, porém o projeto se apresentou funcional e dentro do escopo proposto.
+
