@@ -1,2 +1,48 @@
-# Relatório de encerramento
-# Lições aprendidas
+# Relatório de Encerramento do Projeto: FuteBRol
+
+## Informações sobre o Projeto
+- **Nome do projeto:** FuteBRol
+- **Duração do projeto:** 196 dias
+- **Gerentes:** Paulo Roberto Mello de Macedo e Kaio da Silva dos Santos
+- **Data de entrega:** 10/09/2024
+- **Proprietário do projeto:** Diogo Silveira Mendonça
+- **Status do projeto:** Finalizado
+
+## Objetivos do Relatório
+- Validar os marcos e sucessos do projeto.
+- Ressaltar métricas de sucesso.
+- Identificar destaques, melhores práticas e lições aprendidas.
+- Concluir formalmente o projeto.
+
+## Métricas de Sucesso
+- **Partidas:** Criação e organização de partidas.
+- **Convites:** Compartilhamento de entradas em times ou torneios.
+- **Times:** Criação e organização de times.
+- **Torneios:** Criação e organização de torneios.
+- **Login:** Gerenciamento de acesso dos usuários.
+
+## Performance de Orçamento e Satisfação do Cliente
+- **Orçamento:** Dentro do previsto.
+- **Cronograma:** Pontual.
+- **Escopo:** Atendeu às necessidades.
+- **Qualidade:** Dentro das expectativas.
+- **Comunicação:** Insuficiente.
+- **Geral:** Dentro das expectativas.
+
+## Gerenciamento de Comunicação
+- Comunicação realizada por WhatsApp, Teams e presencialmente.
+- Comunicação entre equipes foi afetada pela greve, resultando em pouca sinergia.
+
+## Gerenciamento dos Riscos
+- **Falta de Comunicação:** Ocorreu devido à greve.
+- **Desconhecimento de Tecnologia:** Não afetou o projeto.
+- **Exclusão Acidental do Repositório:** Não ocorreu.
+- **Não Aceitação do Software:** Não ocorreu.
+- **Falta de Documentação:** Toda a documentação foi feita conforme planejado.
+
+## Lições Aprendidas
+- **Iniciação do Projeto:** Importância de um bom planejamento inicial e definição clara de responsabilidades.
+- **Levantamento de Requisitos:** Todos devem ter uma visão clara do produto a ser desenvolvido.
+- **Gerenciamento de Tempo:** Melhorar a organização do tempo, especialmente em situações adversas como greves.
+- **Gerenciamento:** Aprender a manter o cronograma, mas estar preparado para imprevistos.
+- **Comunicação:** A importância de uma comunicação transparente e constante para o sucesso do projeto.
