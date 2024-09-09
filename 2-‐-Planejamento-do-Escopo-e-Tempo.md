@@ -7,3 +7,4 @@
 # Cronograma do projeto após solicitação de mudança
 ![image](https://github.com/user-attachments/assets/b90943aa-e14b-4c01-9003-ad3520cff109)
 
+![image](https://github.com/user-attachments/assets/d8694f7a-c667-44b9-984a-d102d852f9dd)
