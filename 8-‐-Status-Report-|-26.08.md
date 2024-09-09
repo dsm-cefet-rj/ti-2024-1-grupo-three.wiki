@@ -1,5 +1,13 @@
 # Report de Riscos
 
+| Categoria                  | Risco                                 | Ocorreu? | Descrição                                                                                       |
+|----------------------------|---------------------------------------|----------|-------------------------------------------------------------------------------------------------|
+| Gerência e Técnicos        | Falta de Comunicação entre a equipe    | Sim      | Devido à greve, a sinergia e interação dos grupos acabou sendo afetada por conta do grande período afastado do projeto. |
+| Técnicos                    | Desconhecimento em determinada tecnologia | Não      | Algumas tecnologias eram sim desconhecidas, porém isso não afetou o andamento do projeto.     |
+| Gerência e Técnicos        | Exclusão acidental do Repositório       | Não      | Não houve a exclusão acidental do repositório.                                                  |
+| Externo                     | Não aceitação do software pelo Público  | Não      | O projeto caminhou de acordo com o cronograma estipulado da qualidade do projeto.               |
+| Gerência                    | Falta de documentação                  | Não      | Toda a documentação foi feita como planejado.                                                   |
+
 # Matriz de Engajamento de partes interessadas
 | Stakeholder             | Função  | Não Informado | Resistente | Neutro | Apoiador | Líder |
 |-------------------------|---------|---------------|------------|--------|----------|-------|
