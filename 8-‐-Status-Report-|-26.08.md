@@ -42,6 +42,8 @@
 
 
 # Status Report
+[Link da planilha](https://1drv.ms/f/s!AielbXlFzG39jJRwv_h4pPqoxuKzpg?e=a1N1Iu)
+
 ![image](https://github.com/user-attachments/assets/df1f8203-9c6e-4a1c-8716-94a52c07f97f)
 ![image](https://github.com/user-attachments/assets/141f59c8-4144-40d0-96f0-c92e2cf9f3ec)
 ![image](https://github.com/user-attachments/assets/0183c35e-f25b-44e6-92e2-91f8aa3061d4)
